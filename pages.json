@@ -1,0 +1,73 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "求职助手"
+			}
+		},
+		{
+			"path": "pages/company/list",
+			"style": {
+				"navigationBarTitleText": "公司管理"
+			}
+		},
+		{
+			"path": "pages/company/edit",
+			"style": {
+				"navigationBarTitleText": "公司信息"
+			}
+		},
+		{
+			"path": "pages/company/detail",
+			"style": {
+				"navigationBarTitleText": "公司详情"
+			}
+		},
+		{
+			"path": "pages/question/list",
+			"style": {
+				"navigationBarTitleText": "面试问题"
+			}
+		},
+		{
+			"path": "pages/question/edit",
+			"style": {
+				"navigationBarTitleText": "问题信息"
+			}
+		},
+		{
+			"path": "pages/question/detail",
+			"style": {
+				"navigationBarTitleText": "问题详情"
+			}
+		},
+		{
+			"path": "pages/application/list",
+			"style": {
+				"navigationBarTitleText": "投递记录"
+			}
+		},
+		{
+			"path": "pages/application/edit",
+			"style": {
+				"navigationBarTitleText": "投递信息"
+			}
+		},
+		{
+			"path": "pages/application/detail",
+			"style": {
+				"navigationBarTitleText": "投递详情"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "求职助手",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"app-plus": {
+			"background": "#efeff4"
+		}
+	}
+}
